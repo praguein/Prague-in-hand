@@ -1,0 +1,272 @@
+[
+  {
+    "id": 1,
+    "name": "Prague Castle",
+    "area": "Hradčany",
+    "description": "Historic castle complex overlooking the city.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Prague%20Castle%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 2,
+    "name": "Charles Bridge",
+    "area": "Staré Město / Malá Strana",
+    "description": "Historic stone bridge across the Vltava.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Charles%20Bridge%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 3,
+    "name": "Old Town Square",
+    "area": "Staré Město",
+    "description": "Historic square with the Astronomical Clock.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Old%20Town%20Square%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 4,
+    "name": "St. Vitus Cathedral",
+    "area": "Hradčany",
+    "description": "Gothic cathedral within Prague Castle.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=St.%20Vitus%20Cathedral%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 5,
+    "name": "Petřín Hill",
+    "area": "Malá Strana",
+    "description": "Gardens and panoramic views.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pet%C5%99%C3%ADn%20Hill%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 6,
+    "name": "Vyšehrad",
+    "area": "Vyšehrad",
+    "description": "Historic fortified hill above the river.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Vy%C5%A1ehrad%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 7,
+    "name": "National Museum",
+    "area": "Václavské náměstí",
+    "description": "Museum of natural history and Czech history.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=National%20Museum%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 8,
+    "name": "Jewish Quarter",
+    "area": "Josefov",
+    "description": "Historic synagogues and Jewish heritage.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Jewish%20Quarter%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 9,
+    "name": "Municipal House",
+    "area": "Náměstí Republiky",
+    "description": "Art Nouveau landmark.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Municipal%20House%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 10,
+    "name": "Kampa",
+    "area": "Malá Strana",
+    "description": "Riverside island and park.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kampa%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 11,
+    "name": "Letná Park",
+    "area": "Holešovice",
+    "description": "Park with views across the city.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Letn%C3%A1%20Park%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 12,
+    "name": "Dancing House",
+    "area": "Rašínovo nábřeží",
+    "description": "Contemporary architectural landmark.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Dancing%20House%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 13,
+    "name": "National Theatre",
+    "area": "Národní",
+    "description": "Historic theatre on the riverbank.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=National%20Theatre%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 14,
+    "name": "Strahov Monastery",
+    "area": "Strahov",
+    "description": "Historic monastery and library.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Strahov%20Monastery%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 15,
+    "name": "Loreto",
+    "area": "Hradčany",
+    "description": "Baroque pilgrimage site.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Loreto%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 16,
+    "name": "Powder Tower",
+    "area": "Náměstí Republiky",
+    "description": "Historic Gothic city gate.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Powder%20Tower%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 17,
+    "name": "Wenceslas Square",
+    "area": "Nové Město",
+    "description": "Major city boulevard.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Wenceslas%20Square%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 18,
+    "name": "Rudolfinum",
+    "area": "Alšovo nábřeží",
+    "description": "Concert hall and gallery.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rudolfinum%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 19,
+    "name": "Wall of John Lennon",
+    "area": "Malá Strana",
+    "description": "Colorful mural and public landmark.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Wall%20of%20John%20Lennon%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 20,
+    "name": "Wallenstein Garden",
+    "area": "Malá Strana",
+    "description": "Historic palace garden.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Wallenstein%20Garden%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 21,
+    "name": "Prague Zoo",
+    "area": "Troja",
+    "description": "Zoological garden.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Prague%20Zoo%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 22,
+    "name": "Botanical Garden",
+    "area": "Troja",
+    "description": "Botanical collections and gardens.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Botanical%20Garden%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 23,
+    "name": "Troja Château",
+    "area": "Troja",
+    "description": "Baroque château.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Troja%20Ch%C3%A2teau%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 24,
+    "name": "DOX",
+    "area": "Holešovice",
+    "description": "Contemporary art centre.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=DOX%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 25,
+    "name": "National Technical Museum",
+    "area": "Letná",
+    "description": "Museum of technology and industry.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=National%20Technical%20Museum%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 26,
+    "name": "Žižkov Television Tower",
+    "area": "Žižkov",
+    "description": "Distinctive tower and city views.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=%C5%BDi%C5%BEkov%20Television%20Tower%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 27,
+    "name": "Riegrovy Sady",
+    "area": "Vinohrady",
+    "description": "Park with skyline views.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Riegrovy%20Sady%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 28,
+    "name": "Stromovka",
+    "area": "Bubeneč",
+    "description": "Large urban park.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Stromovka%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 29,
+    "name": "Náplavka",
+    "area": "Rašínovo nábřeží",
+    "description": "Riverside promenade.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=N%C3%A1plavka%20Prague",
+    "verification": "editorial-review-required"
+  },
+  {
+    "id": 30,
+    "name": "Havlíčkovy Sady",
+    "area": "Vinohrady",
+    "description": "Historic landscaped park.",
+    "category": "attractions",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Havl%C3%AD%C4%8Dkovy%20Sady%20Prague",
+    "verification": "editorial-review-required"
+  }
+]
