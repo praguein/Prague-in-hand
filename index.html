@@ -31,4 +31,21 @@ openCategory=function(n){if(n==='Events')woSelected=-1;woOldOpen(n)};
 function woPick(i){woSelected=i;render();window.scrollTo(0,0)}
 function woDate(d){return '2026-12-'+String(d).padStart(2,'0')}
 render=function(){if(category!=='Events')return woOldRender();const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Prague',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());const seasonal=today<='2026-12-31';if(!seasonal&&woSelected===3)woSelected=-1;const rows=woData.filter(e=>woDate(e[2])>=today&&(woSelected<0||e[0]===woSelected)).sort((a,b)=>a[1]-b[1]||a[3].localeCompare(b[3]));view.innerHTML='<p style="text-align:center;letter-spacing:2px;color:#d4bb91">PRAGUE IN HAND</p><h1>WHAT’S ON</h1><p>'+tr('Discover Prague · 15–31 December 2026','Objevte Prahu · 15.–31. prosince 2026')+'</p>'+ (woSelected<0?'<div id="woTiles">'+woNames.map((n,i)=>i===3&&!seasonal?'':'<button class="woTile" onclick="woPick('+i+')"><img alt="" src="'+woPhotos[i]+'"><span>'+(cz?woCZ[i]:n)+'</span></button>').join('')+'</div>':'<button onclick="woPick(-1)">‹ '+tr('All categories','Všechny kategorie')+'</button><h2>'+(cz?woCZ[woSelected]:woNames[woSelected])+'</h2>')+'<p style="font-size:12px;color:#aaa">'+tr('Illustrative category photos. Check programme and ticket availability before visiting. Theatre photo: <a href="https://commons.wikimedia.org/wiki/File:Theatre_of_the_Estates,_Praha,_Czech_Republic.jpg" target="_blank" rel="noopener">Oliver Beckstein</a> (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>, cropped and toned).','Ilustrační fotografie kategorií. Před návštěvou ověřte program a dostupnost vstupenek. Foto divadla: <a href="https://commons.wikimedia.org/wiki/File:Theatre_of_the_Estates,_Praha,_Czech_Republic.jpg" target="_blank" rel="noopener">Oliver Beckstein</a> (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>, ořez a barevná úprava).')+'</p>'+rows.map(e=>'<article class="woEvent"><small>'+e[1]+(e[2]!==e[1]?'–'+e[2]:'')+'.12.2026 '+e[3]+' · '+(cz?woCZ[e[0]]:woNames[e[0]])+'</small><h3>'+e[4]+'</h3><div>'+e[5]+'</div><a href="'+e[6]+'" target="_blank" rel="noopener">'+tr('Programme / tickets','Program / vstupenky')+' ↗</a><a href="https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(e[5]+', Prague, Czechia')+'">'+tr('Directions','Navigace')+' ↗</a></article>').join('')+(rows.length?'':'<p>'+tr('New events coming soon.','Nové akce připravujeme.')+'</p>')};
+</script><style>
+#section:has(#woTiles),#section:has(.woEvent){background:#090909}
+#woTiles{gap:10px!important}
+#section #woTiles .woTile{position:relative;min-height:180px;aspect-ratio:1/1.12;border:1px solid #c9a363;border-radius:15px;box-shadow:0 2px 9px #b58b3533;background:#080808}
+#section #woTiles .woTile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.05) brightness(.85)}
+#section #woTiles .woTile span{position:absolute;inset:auto 0 0;padding:32px 8px 15px;background:linear-gradient(transparent,#080808 75%);font: bold 16px Georgia,serif;color:#e5c58b}
+#section .woEvent{display:grid;grid-template-columns:1fr 94px;gap:6px 12px;border-color:#ad8952;background:#11100e;padding:12px}
+#section .woEvent h3{font: bold 21px Georgia,serif;margin:3px 0;color:#e5c58b}
+#section .woEvent small{font-size:11px}
+#section .woEvent .woThumb{grid-column:2;grid-row:1/4;width:94px;height:100%;min-height:92px;object-fit:cover;border-radius:8px}
+#section .woEvent .woLinks{grid-column:1/-1;display:flex;gap:8px}
+#section .woEvent .woLinks a{flex:1;text-align:center;border:1px solid #66563f;border-radius:7px;padding:8px 3px;margin:4px 0 0;text-decoration:none;font-size:12px}
+</style><script>
+const woLuxuryPrev=render;
+render=function(){woLuxuryPrev();if(category!=='Events')return;
+view.querySelectorAll('.woEvent').forEach(card=>{const title=card.querySelector('h3').textContent;const event=woData.find(e=>e[4]===title);if(!event)return;const im=document.createElement('img');im.className='woThumb';im.src=woPhotos[event[0]];im.alt=tr('Illustrative category photo','Ilustrační fotografie kategorie');card.append(im);const links=document.createElement('div');links.className='woLinks';card.querySelectorAll('a').forEach(a=>links.append(a));card.append(links);});
+};
 </script></html>
