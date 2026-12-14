@@ -61,4 +61,11 @@ const b=document.createElement('button');b.textContent=tr('All categories','Vše
 const heading=view.querySelector('h1');if(heading)heading.after(nav);
 if(woSelected>=0){const old=Array.from(view.querySelectorAll('button')).find(x=>x!==b&&x.textContent.startsWith('‹'));if(old)old.remove();}
 };
+</script><style>
+main button.pih-tile{box-sizing:border-box;background:#080808;border:3px solid #000;border-radius:10px;overflow:hidden;padding:0;display:flex;align-items:flex-end;justify-content:center;isolation:isolate;color:#e5c58b}
+main button.pih-tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:brightness(.85) saturate(.85)}
+main button.pih-tile::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 25%,rgba(0,0,0,.92));z-index:-1}
+main button.pih-tile span{display:block;padding:5px 3px 8px;font:bold clamp(10px,3.2vw,17px) Georgia,serif;text-align:center;text-shadow:0 1px 3px black}
+</style><script>
+(()=>{const tiles=[...root.querySelectorAll('button')].filter(b=>configs[b.getAttribute('aria-label')]&&b.getAttribute('aria-label')!=='Events');for(const b of tiles){const name=b.getAttribute('aria-label');const adult=name==='Adult & Casinos';const source=adult?getComputedStyle(b).backgroundImage.match(/^url\(["']?(.*?)["']?\)$/)?.[1]:photos[configs[name][0]];b.classList.remove('adult');b.classList.add('pih-tile');b.style.left=(parseFloat(b.style.left)-.65)+'%';b.style.top=(parseFloat(b.style.top)-.3)+'%';b.style.width=(parseFloat(b.style.width)+1.3)+'%';b.style.height=(parseFloat(b.style.height)+.6)+'%';const im=document.createElement('img');im.alt='';im.src=adult?photo('Casinos'):source;const label=document.createElement('span');label.textContent=name.toUpperCase()+(adult?' 18+':'');b.replaceChildren(im,label);}})();
 </script></html>
