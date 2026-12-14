@@ -71,11 +71,14 @@ main button.pih-tile span{display:block;padding:5px 3px 8px;font:bold clamp(10px
 </script><style id="pih-black-frames">
 main button.pih-tile{border-color:#000!important;box-shadow:0 0 0 4px #000!important;outline:2px solid #000;outline-offset:0}
 main button.pih-tile:focus-visible{outline:2px solid white}
-</style><style id="pih-bronze-home">main button.pih-tile{border:0!important;outline:0!important;box-shadow:none!important}main button.pih-tile:focus-visible{outline:2px solid white!important}</style><script>
-(()=>{const im=root.querySelector(':scope > img');const apply=()=>{const cv=document.createElement('canvas');cv.width=im.naturalWidth;cv.height=im.naturalHeight;const ctx=cv.getContext('2d');ctx.drawImage(im,0,0);const d=ctx.getImageData(0,0,cv.width,cv.height),a=d.data,w=cv.width,h=cv.height;
-for(let y=0;y<h;y++){const v=y/h;for(let x=0;x<w;x++){const u=x/w,i=(y*w+x)*4,R=a[i],G=a[i+1],B=a[i+2];const gold=R>90&&G>65&&R>G*.95&&G>B*1.25&&R>B*1.4;if(!gold)continue;
-const edge=u<.035||u>.965;const frame=(v>.10&&v<.235&&(edge||v<.12||v>.225))||(v>.285&&v<.405&&(edge||v<.30||v>.395))||(v>.405&&v<.52&&(edge||v<.425||v>.505))||(v>.895&&v<.91);
-if(frame){a[i]=a[i+1]=a[i+2]=8;continue;}
-if((v>.255&&v<.29)||(v>.331&&v<.371&&u>.56&&u<.94)){a[i]=Math.round(R*.62);a[i+1]=Math.round(G*.42);a[i+2]=Math.round(B*.38+20);}
-}}ctx.putImageData(d,0,0);im.src=cv.toDataURL('image/png');};if(im.complete&&im.naturalWidth)apply();else im.addEventListener('load',apply,{once:true});})();
+</style><style id="pih-bronze-home">main button.pih-tile{border:0!important;outline:0!important;box-shadow:none!important}main button.pih-tile:focus-visible{outline:2px solid white!important}</style><style id="pih-clean-pass">
+main .clean-pass{position:absolute;left:1%;width:98%;top:29.5%;height:11.5%;background:#000;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3%;box-sizing:border-box;color:#f1ce68;text-align:center;z-index:2}
+main .clean-pass strong{font:bold clamp(12px,3.8vw,22px) Arial;letter-spacing:1px}
+main .clean-pass .pass-row{display:flex;align-items:center;justify-content:center;gap:4%;width:100%}
+main .clean-pass b{font:bold clamp(24px,8vw,44px) Georgia;white-space:nowrap}
+main .clean-pass button{position:static;background:linear-gradient(100deg,#98572e,#c99156,#98572e);color:#000;border:0;border-radius:20px;padding:2% 4%;font:bold clamp(10px,3vw,17px) Arial;white-space:nowrap}
+main .clean-pass small{font-size:clamp(11px,3.5vw,19px)}
+main .clean-save{position:absolute;left:2%;width:96%;top:24.8%;height:4.5%;display:flex;align-items:center;justify-content:center;background:linear-gradient(100deg,#98572e,#c99156,#98572e);border-radius:12px;color:#000;font:bold clamp(12px,4vw,23px) Arial;z-index:2}
+</style><script>
+(()=>{const old=root.querySelector('button[aria-label="Get your pass"]');old.style.display='none';const save=document.createElement('div');save.className='clean-save';save.textContent='SAVE UP TO 10% ON YOUR BILL';root.append(save);const pass=document.createElement('div');pass.className='clean-pass';pass.innerHTML='<strong>LIFETIME ACCESS</strong><div class="pass-row"><b>ONLY €5</b><button aria-label="Get your pass">GET YOUR PASS ›</button></div><small>Pay once. Enjoy forever.</small>';pass.querySelector('button').onclick=()=>show('Get your pass');root.append(pass);})();
 </script></html>
