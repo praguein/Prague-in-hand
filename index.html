@@ -48,4 +48,17 @@ const woLuxuryPrev=render;
 render=function(){woLuxuryPrev();if(category!=='Events')return;
 view.querySelectorAll('.woEvent').forEach(card=>{const title=card.querySelector('h3').textContent;const event=woData.find(e=>e[4]===title);if(!event)return;const im=document.createElement('img');im.className='woThumb';im.src=woPhotos[event[0]];im.alt=tr('Illustrative category photo','Ilustrační fotografie kategorie');card.append(im);const links=document.createElement('div');links.className='woLinks';card.querySelectorAll('a').forEach(a=>links.append(a));card.append(links);});
 };
+</script><style>
+#section .woCategoryNav{display:flex;align-items:center;justify-content:space-between;margin:12px 0;gap:8px}
+#section .woCategoryNav button{border:1px solid #ad8952;background:#14110d;color:#e5c58b;border-radius:8px;padding:10px 14px}
+#section #woTiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+#section #woTiles .woTile{overflow:hidden}
+</style><script>
+const woNavPrevious=render;
+render=function(){woNavPrevious();if(category!=='Events')return;
+const nav=document.createElement('div');nav.className='woCategoryNav';
+const b=document.createElement('button');b.textContent=tr('All categories','Všechny kategorie');b.onclick=()=>woPick(-1);nav.append(b);
+const heading=view.querySelector('h1');if(heading)heading.after(nav);
+if(woSelected>=0){const old=Array.from(view.querySelectorAll('button')).find(x=>x!==b&&x.textContent.startsWith('‹'));if(old)old.remove();}
+};
 </script></html>
