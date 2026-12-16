@@ -121,17 +121,9 @@ const prevRender=render;render=function(){prevRender();refresh()};const prevList
     pending=true;
     url.searchParams.delete(google?'origin':'saddr');
     if(google)url.searchParams.set('dir_action','navigate');
-    let done=false;
-    const finish=function(position){
-      if(done)return;done=true;pending=false;
-      if(position && position.coords && position.coords.accuracy<=100 && Date.now()-position.timestamp<=15000){
-        const c=position.coords;
-        if(Number.isFinite(c.latitude)&&Number.isFinite(c.longitude))url.searchParams.set(google?'origin':'saddr',c.latitude+','+c.longitude);
-      }
-      window.location.assign(url.toString());
-    };
-    if(!navigator.geolocation){finish();return}
-    try{navigator.geolocation.getCurrentPosition(finish,function(){finish()},{enableHighAccuracy:true,maximumAge:0,timeout:6000})}catch(e){finish()}
+    // Let the native map provider resolve the current device location.
+    pending=false;
+    window.location.assign(url.toString());
   },true);
 })();
 </script></html>
